@@ -1,0 +1,18 @@
+@media screen  and (max-width: 611px) {
+    .container-fluid .desc {
+        display: none;
+    }
+    
+    .header-icons i{
+        display: none;
+    }
+   .my-btn p {
+       font-size: 0;
+   }
+
+   .my-btn p::after {
+    content:"Add";
+    font-size: 14px;
+
+   }
+}

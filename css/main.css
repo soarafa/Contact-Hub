@@ -1,0 +1,210 @@
+/* Main Styles */
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--body-color);
+}
+/* Fonts Classes */
+
+.text-xs {
+    font-size: 12px;
+}
+
+.text-sm {
+    font-size: 12px;
+}
+
+.text-base {
+    font-size: 14px;
+}
+.text-md {
+    font-size: 16px;
+}
+
+.text-lg {
+    font-size: 18px;
+}
+
+.text-xl {
+    font-size: 20px;
+}
+
+.text-2xl {
+    font-size: 24px;
+}
+.text-3xl {
+    font-size: 30px;
+}
+:root{
+--icons-color: #6432F9;
+--navbar-color: #FDFDFE;
+--bg-color:#F8FAFC;
+--bg-pink-color: #F60E40;
+--bg-orange-color: #FF9700;
+--bg-blue-color: #1965FD;
+--secondary-color: #6a7282;
+--bg-header-color: #FFF8EC;
+--purple-color: #7f22fe;
+--grey-color: #6a7282;
+--grey-dark-color: #3E495A;
+--body-color: #F3F7FD;
+--greanColor : #009966;
+--greanBbColor : #D0FAE5;
+
+}
+.w-90{
+    width: 90%;
+}
+.w-95{
+    width: 95%;
+}
+.bg-white{
+    background-color: #fff;
+}
+
+.grey-color{
+    color: var(--grey-color);
+}
+.secondary-color{
+    color: var(--secondary-color);
+}
+.color-white{
+    color: #fff;
+}
+.bg-color-grey{
+    background-color: var(--bg-color);
+}
+.icons-color{
+background-image: linear-gradient(135deg, #6432F9, #a855f7);}
+/* button styles */
+.my-btn{
+background-color: var(--icons-color);
+padding: 3px 6px;
+border-radius: 8px;
+background-image: linear-gradient(135deg, #6432F9, #a855f7);
+color: #fff;
+}
+
+.my-btn button{
+color: #fff;  
+font-weight: 400;
+font-size: 14px;
+}
+
+
+.my-navbar {
+    background-color: var(--navbar-color) !important;
+}
+
+.my-btn:hover{
+ transform: translateY(-2px);
+ transition: all 0.3s ease;
+
+}
+
+.purple-color{
+    color: var(--purple-color);
+}
+
+.header-icons i {
+    border-radius: 8px;
+    padding: 12px;
+    width: 40px;
+    height: 40px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-icons i:hover{
+    background-color: #F3F4F6;
+    
+
+}
+
+/* section 1 styles */
+.group-icon{
+    background-color: var(--bg-blue-color);
+    padding: 4px;    
+    border-radius: 8px;
+    color: #fff;
+}
+
+
+.fav-icon {
+    background-color: var(--bg-orange-color);
+    padding: 4px;
+    border-radius: 8px;
+    color: #fff;
+}
+.emergency-icon {
+    background-color: var(--bg-pink-color);
+    padding: 4px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.navbar form.search input:focus{
+    border-color: var(--icons-color);
+    box-shadow: 0 0 0 0.2rem rgba(100, 50, 249, 0.25);
+
+}
+
+.card-icons{
+    width: 40px;
+    height: 40px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+.accordion .accordion-item .accordion-header .accordion-button{
+    background-color: var(--bg-header-color);
+}
+
+.accordion-button:not(.collapsed) {
+    color:black;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.display-icons{
+    width: 1.875rem;
+    height: 1.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+.react{
+    width: 15px;
+    height: 15px;
+    padding: .9375rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: .5rem;
+}
+.react:hover {
+    background-color: #F3F4F6;
+}
+.fa-star:hover{
+    color:var(--bg-orange-color)
+}
+
+.fa-heart:hover ,.fa-trash:hover{
+color :var(--bg-pink-color);
+} 
+
+.fa-pen:hover{
+    color: var(--icons-color);
+} 
+
+.sections-content{
+  background-color: var(--body-color);
+  
+}
+.sections-content:hover{
+  background-color: var(--bg-header-color);
+  
+}
